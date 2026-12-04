@@ -1,4 +1,5 @@
 # 🏎️ Neon Highway – 2D Car Racing Game
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/5239090e-d15c-4fe1-8fb0-e0fd5874423b" />
 
 <p align="center">
   <b>A Fun, Interactive and Responsive 2D Car Racing Game</b>
